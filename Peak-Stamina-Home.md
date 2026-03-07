@@ -31,7 +31,7 @@ If this is your first time using the mod, most core values can be found in `conf
 
 ### Global Links
 
-* [Main Wiki Hub](https://www.google.com/search?q=Home)
+* [Main Wiki Hub](https://github.com/Swiss8191/Peak-Stamina/wiki)
 
 * [Report a Bug](https://github.com/Swiss8191/Peak-Stamina/issues)
 
