@@ -6,7 +6,7 @@ This page explains how to assign stamina costs to specific items and how to crea
 
 ## Item Depletion Costs
 
-Assign stamina costs to any item. Multiple cost types can be stacked on a single item (e.g., a shield that drains stamina to hold and to block). Using a **negative** value will restore stamina during the action.
+Assign stamina costs to any item. Multiple cost types can be stacked on a single item (e.g., a shield that drains stamina to hold and to block). Using a negative value will restore stamina during the action.
 
 ### Cost Types
 
