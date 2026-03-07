@@ -5,7 +5,7 @@ This page explains how to customize the appearance, animations, and behavior of 
 
 ## Auto HUD System
 
-The Auto HUD system allows the stamina bar to intelligently hide itself when not needed, keeping your screen clear during exploration or downtime.
+The Auto HUD system allows the stamina bar to hide itself when not needed.
 
 * `autoHudMode`: Determines how the bar enters and exits the screen.
     * `FADE`: Bar changes transparency.
