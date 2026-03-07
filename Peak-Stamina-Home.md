@@ -21,12 +21,7 @@ Peak Stamina replaces vanilla sprinting with a resource management system involv
 
 If this is your first time using the mod, most core values can be found in `config/peak_stamina/common.toml`. For advanced logic like adding compatibility for other mods, you will primarily work within `config/peak_stamina/lists.toml`.
 
-### Key Features
-
-* **Fatigue System:** Staying at low stamina for too long reduces your maximum capacity.
-* **Weight System:** Large inventories naturally slow down stamina regeneration and reduce the maximum cap.
-* **Dynamic HUD:** A custom bar that visually stacks and changes colors based on active penalties or bonus stamina levels.
-
+If you have any questions on how to do a specific thing or just a suggestion, feel free to ask me! Im normally very active on curseforge so you can leave a message there.
 ---
 
 ### Global Links
