@@ -19,7 +19,7 @@ Peak Stamina replaces vanilla sprinting with a resource management system involv
 
 ### Getting Started
 
-If this is your first time using the mod, most core values can be found in `config/peak_stamina/common.toml`. For advanced logic like adding compatibility for other mods, you will primarily work within `config/peak_stamina/lists.toml`. 
+If this is your first time using the mod, most core values can be found in `config/peak_stamina/common.toml`. For advanced logic like adding compatibility for other mods, customizing/creating consumables, item costs, and so on, you will primarily work within `config/peak_stamina/lists.toml`. 
 
 If you have any questions on how to do a specific thing or just a suggestion, feel free to ask me! Im normally very active on curseforge so you can leave a message there.
 
