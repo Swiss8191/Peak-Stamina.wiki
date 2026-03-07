@@ -76,5 +76,3 @@ You can chain multiple effects onto a single item to create complex interactions
 * [[PS: Universal Integrations]] (Next Section)
 
 ---
-
-**Would you like me to generate the "PS: Universal Integrations" page next?**
