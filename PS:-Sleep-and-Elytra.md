@@ -12,7 +12,7 @@ Fatigue accumulates when staying at low stamina, but it can be managed through r
 * `sleepFatigueReduction` (Default: `20.0`): Flat amount of fatigue penalty removed after a successful sleep. Set to a high number to fully clear it.
 * `penaltyRecoveryDelay` (Default: `100`): Ticks (5 seconds) before fatigue begins healing after your stamina returns to a safe level.
 
-(Note: Only food tagged with `CURE;FATIGUE;value` will cure fatigue. See the Items and Consumables page for details.)
+> Note: Only food tagged with `CURE;FATIGUE;value` will cure fatigue. See the Items and Consumables page for details.
 
 ---
 
