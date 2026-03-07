@@ -69,8 +69,7 @@ The 8th argument (IconText) sets what appears on the bar. Type any character or 
 
 #### Nested NBT Paths (you should read this incase it doesn't work, it is located at the bottom of universal buff)
 
-<br><br>
-
+----------
 
 ### Universal Buffs (NBT & Status Effects)
 
@@ -133,6 +132,27 @@ Use `.` to navigate inside nested NBT tags, chaining as many levels as needed:
 
 > **Troubleshooting:** If the correct path still doesn't work, try prefixing with `ForgeCaps.` followed by the rest of the path. Example: `"NBT;ForgeCaps.legendarysurvivaloverhaul:temperature.temperature;*<;12;40;2.0;65535;❄"`
 > 
+
+----------
+
+## ParCool Compatibility
+
+Peak Stamina includes support for the **ParCool** mod. As long as you have at least 1 stamina remaining, you can initiate a ParCool action. If the action costs more than your current stamina, you will drop to 0.
+
+* `parCoolActionCosts`: Defines stamina costs for specific parkour moves.
+**Format:** `"ActionName;START;Cost;CONTINUE;Cost"`
+
+```toml
+# Vault: 8.0 stamina instantly
+"Vault;START;8.0"
+
+# Wall Run: 15.0 to start, then 0.5/tick to maintain
+"WallRun;START;15.0;CONTINUE;0.5"
+
+```
+
+> **Note:** Use a negative cost value to cause a parkour action to restore stamina instead.
+
 ----------
 
 * [[PS: Items and Consumables]] (Previous)
