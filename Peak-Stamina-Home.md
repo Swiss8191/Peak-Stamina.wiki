@@ -1,5 +1,3 @@
-To set up the **Peak Stamina https://www.google.com/search?q=Home** page as a functional navigation hub, use the following layout. This page acts as the "table of contents" specifically for this mod, allowing users to jump to the detailed configuration guides.
-
 ---
 
 # Peak Stamina Documentation
