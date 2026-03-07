@@ -81,6 +81,7 @@ Each point of `weight_limit` adds `+0.5` to the threshold and `+1.0` to the limi
 
 ### Navigation
 
+* [[PS: Base Settings]] (Previous)
 * [[Peak Stamina Home]]
 * [[PS: Items and Consumables]] (Next Section)
 
