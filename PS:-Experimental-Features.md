@@ -31,26 +31,6 @@ Mobs must be explicitly added to this list to participate in the stamina system.
 
 ---
 
-## ParCool Compatibility
-
-Peak Stamina includes support for the **ParCool** mod. As long as you have at least 1 stamina remaining, you can initiate a ParCool action. If the action costs more than your current stamina, you will drop to 0.
-
-* `parCoolActionCosts`: Defines stamina costs for specific parkour moves.
-**Format:** `"ActionName;START;Cost;CONTINUE;Cost"`
-
-```toml
-# Vault: 8.0 stamina instantly
-"Vault;START;8.0"
-
-# Wall Run: 15.0 to start, then 0.5/tick to maintain
-"WallRun;START;15.0;CONTINUE;0.5"
-
-```
-
-> **Note:** Use a negative cost value to cause a parkour action to restore stamina instead.
-
----
-
 ### Navigation
 
 * [[PS: Commands and Attributes]] (Previous)
