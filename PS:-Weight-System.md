@@ -58,7 +58,7 @@ customTagWeights = [
 
 ---
 
-## Advanced Integrations
+## Mod Compatability
 
 ### Container Support
 
@@ -85,5 +85,3 @@ Each point of `weight_limit` adds `+0.5` to the threshold and `+1.0` to the limi
 * [[PS: Items and Consumables]] (Next Section)
 
 ---
-
-**Would you like me to generate the "PS: Items and Consumables" page next?**
