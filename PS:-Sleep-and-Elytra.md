@@ -1,6 +1,6 @@
 # Sleep and Elytra
 
-This page covers specialized recovery mechanics and the aerodynamic stall system. These settings are located in `config/peak_stamina/common.toml`.
+This page covers fatigue recovery mechanics and the elytra stall system. These settings are located in `config/peak_stamina/common.toml`.
 
 ## Sleep and Fatigue Recovery
 
