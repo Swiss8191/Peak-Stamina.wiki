@@ -33,7 +33,7 @@ Mobs must be explicitly added to this list to participate in the stamina system.
 
 ## ParCool Compatibility
 
-Peak Stamina includes alpha-level support for the **ParCool** mod. As long as you have at least 1 stamina remaining, you can initiate a ParCool action. If the action costs more than your current stamina, you will drop to 0.
+Peak Stamina includes support for the **ParCool** mod. As long as you have at least 1 stamina remaining, you can initiate a ParCool action. If the action costs more than your current stamina, you will drop to 0.
 
 * `parCoolActionCosts`: Defines stamina costs for specific parkour moves.
 **Format:** `"ActionName;START;Cost;CONTINUE;Cost"`
@@ -47,19 +47,7 @@ Peak Stamina includes alpha-level support for the **ParCool** mod. As long as yo
 
 ```
 
-(Note: Use a negative cost value to cause a parkour action to restore stamina instead.)
-
----
-
-## Elytra Mechanics
-
-Controls how flight is affected when a player runs out of stamina mid-air.
-
-* `depletionElytra` (Default: `0.25`): Stamina drain per tick while flying.
-* `disableElytraWhenExhausted` (Default: `true`): If true, the Elytra will aerodynamically stall and force-close when stamina hits 0.
-* `exhaustedElytraDrag` (Default: `0.86`): Horizontal speed retained per tick during a stall.
-* `exhaustedElytraGravity` (Default: `-0.025`): Extra vertical pull applied when stalled.
-* `exhaustedElytraMinSpeed` (Default: `0.5`): Speed threshold below which the player is dropped from flight.
+> **Note:** Use a negative cost value to cause a parkour action to restore stamina instead.
 
 ---
 
