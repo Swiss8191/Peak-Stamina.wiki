@@ -1,4 +1,3 @@
-```markdown
 # Experimental Features
 
 The features on this page are considered experimental. They may impact game balance or performance depending on your server size and mod list. These settings are located in `config/peak_stamina/lists.toml`.
@@ -69,9 +68,5 @@ Controls how flight is affected when a player runs out of stamina mid-air.
 * [[PS: Commands and Attributes]] (Previous)
 * [[Peak Stamina Home]] (Home)
 * [[Light Dust Home]] (Next Mod)
-
-```
-
-Would you like me to start on the **Light Dust** wiki pages next, or do you need any final tweaks to the Peak Stamina documentation?
 
 ```
