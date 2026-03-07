@@ -15,7 +15,7 @@ This page covers the fundamental gameplay values for Peak Stamina, primarily loc
 
 ## Action Costs
 
-Action costs define how much stamina is consumed for specific movements. Setting a value to `0` disables the cost for that action. Using a **negative value** will cause the action to restore stamina instead of draining it.
+Action costs define how much stamina is consumed for specific movements. Setting a value to `0` disables the cost for that action. Using a negative value will cause the action to restore stamina instead of draining it.
 
 * `depletionSprint` (Default: `0.15`): Drain per tick while running.
 * `depletionJump` (Default: `0.85`): Instant drain on jump.
