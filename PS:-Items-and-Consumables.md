@@ -2,7 +2,7 @@
 
 # Items and Consumables
 
-This page explains how to assign stamina costs to specific items and how to create complex nutritional or medicinal effects for food and potions. These settings are located in `config/peak_stamina/lists.toml`.
+This page explains how to assign stamina costs to specific items and how to create complex effects for food and potions. These settings are located in `config/peak_stamina/lists.toml`.
 
 ## Item Depletion Costs
 
