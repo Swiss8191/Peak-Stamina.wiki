@@ -26,7 +26,7 @@ You can customize the "feel" of the HUD animations using different easing curves
     * `LINEAR`: Constant speed.
     * `SMOOTHSTEP`: Slow start and end, fast middle.
     * `EASE_OUT_SINE`: Decelerates towards the end.
-    * `EASE_OUT_EXPO`: Rapidly slows down for a "snappy" feel.
+    * `EASE_OUT_EXPO`: Rapidly slows down.
 * `autoHudFadeInSpeed` / `autoHudFadeOutSpeed`: Controls how quickly the bar becomes transparent.
 * `autoHudSlideInSpeed` / `autoHudSlideOutSpeed`: Controls the movement speed of the bar.
 * `autoHudSlideDistance` (Default: `40`): The number of pixels the bar moves when sliding.
