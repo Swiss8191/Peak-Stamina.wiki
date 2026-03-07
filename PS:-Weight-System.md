@@ -1,4 +1,4 @@
-This page details how the Weight System calculates inventory burden and applies stamina penalties. These settings are primarily located in `config/peak_stamina/lists.toml` there are a few configs in `config/peak_stamina/common.toml`.
+This page details how the Weight System calculates inventory burden and applies stamina penalties. These settings are primarily located in `config/peak_stamina/lists.toml` there are a few configs in `config/peak_stamina/common.toml` aswell.
 
 # Weight System
 
