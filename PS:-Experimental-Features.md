@@ -21,7 +21,7 @@ Profiles are reusable templates that define which attribute modifiers are applie
 
 ### Custom Mob Stamina (Whitelist)
 
-Mobs must be explicitly added to this list to participate in the stamina system.
+Mobs must be explicitly added to this list for them to be using the stamina system.
 **Format:** `"EntityID;MaxAttacks;ExhaustionTicks;ProfileName"`
 
 * `MaxAttacks`: The number of hits or shots a mob can perform before becoming exhausted.
