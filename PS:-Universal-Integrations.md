@@ -1,3 +1,5 @@
+## Universal Integrations (aka Universal Compats)
+
 ----------
 
 ### Universal Penalties (NBT & Status Effects)
