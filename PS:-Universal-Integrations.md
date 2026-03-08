@@ -1,7 +1,5 @@
 # Universal Integrations (aka Universal Compats)
 
-----------
-
 ### Universal Penalties (NBT & Status Effects)
 
 Link any mod's data: thirst, temperature, radiation, magic: to the stamina system using comparators. Supports gradual buildup or instant application.
