@@ -1,8 +1,7 @@
----
 
 # Commands and Attributes
 
-Peak Stamina provides a robust set of commands and attributes to help server admins and developers manage player stats, debug mod interactions, and fine-tune the gameplay experience in real-time.
+Peak Stamina provides a set of commands and attributes to help server admins and developers manage player stats, debug mod interactions, and fine tune the gameplay experience during the playthrough.
 
 ## Commands
 
