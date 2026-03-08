@@ -1,4 +1,4 @@
-## Universal Integrations (aka Universal Compats)
+# Universal Integrations (aka Universal Compats)
 
 ----------
 
