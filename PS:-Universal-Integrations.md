@@ -1,6 +1,6 @@
 # Universal Integrations (aka Universal Compats)
 
-This page will explain how to use each of the systems inside this section as well as provide documentation on what is accepted as each arguement. These settings are located in `config/peak_stamina/lists.toml`
+This page will explain how to use each of the systems inside this section as well as provide documentation on what is accepted as each argument. These settings are located in `config/peak_stamina/lists.toml`
 
 ### Universal Penalties (NBT & Status Effects)
 
