@@ -4,7 +4,7 @@ The features on this page are considered experimental. They may impact game bala
 
 ## Entity Stamina
 
-Entity Stamina brings exhaustion mechanics to non-player entities, allowing mobs to run out of energy and suffer combat debuffs.
+Entity Stamina adds exhaustion mechanics to all non player entities that are defined in the whitelist. Allowing for mobs to get exhaustion debuffs of your choosing.
 
 * `enableMobStamina` (Default: `false`): Master toggle for the mob stamina system.
 * `enableExhaustionParticles` (Default: `true`): Toggles the visual "sweat" particle effect when a mob becomes exhausted.
