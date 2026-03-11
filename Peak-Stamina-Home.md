@@ -13,7 +13,7 @@ Peak Stamina replaces vanilla sprinting with a resource management system involv
 * [[PS: Universal Integrations]] — Linking external mod data (NBT/Effects) to stamina.
 * [[PS: HUD and Visuals]] — Customizing the bar appearance and animations.
 * [[PS: Commands and Attributes]] — Developer commands and player stat modifiers.
-* [[PS: Experimental Features]] — Mob stamina and ParCool compatibility.
+* [[PS: Experimental Features]] — Mob stamina.
 
 ---
 
