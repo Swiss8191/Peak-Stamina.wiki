@@ -9,7 +9,7 @@ Peak Stamina replaces vanilla sprinting with a resource management system involv
 * [[PS: Base Settings]] — Master switches, action costs, and recovery rates.
 * [[PS: Sleep and Elytra]] — Fatigue decay, sleep mechanics, and flight stalls.
 * [[PS: Weight System]] — Inventory weight limits and item weight definitions.
-* [[PS: Items and Consumables]] — Tool usage costs and complex food effects.
+* [[PS: Items and Consumables]] — Tool usage costs and food effects.
 * [[PS: Universal Integrations]] — Linking external mod data (NBT/Effects) to stamina.
 * [[PS: HUD and Visuals]] — Customizing the bar appearance and animations.
 * [[PS: Commands and Attributes]] — Developer commands and player stat modifiers.
