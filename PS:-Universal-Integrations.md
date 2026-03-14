@@ -1,6 +1,7 @@
 # Universal Integrations (aka Universal Compats)
 
 This page will explain how to use each of the systems inside this section as well as provide documentation on what is accepted as each argument. These settings are located in `config/peak_stamina/lists.toml`
+> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds.
 
 ### Universal Penalties (NBT & Status Effects)
 
