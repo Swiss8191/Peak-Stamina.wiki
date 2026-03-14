@@ -3,7 +3,7 @@
 
 This page covers the fundamental gameplay values for Peak Stamina, primarily located in `config/peak_stamina/common.toml`. There is not much to explain here...
 
-> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds with the exception of a few configs that require you to leave the world and rejoin the world.
+> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file) with the exception of a few configs that require you to leave the world and rejoin the world.
 
 ## Master Switches
 
