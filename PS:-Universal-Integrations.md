@@ -3,6 +3,43 @@
 This page will explain how to use each of the systems inside this section as well as provide documentation on what is accepted as each argument. These settings are located in `config/peak_stamina/lists.toml`
 > You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file). [Version 1.8.15+ only]
 
+----------
+
+#### How to Find Player NBT Data In-Game
+
+To link Peak Stamina to another mod, you need to know exactly what the other mod calls its data. You can find this out easily in-game using vanilla commands:
+
+1.  Join your world with the target mod installed.
+    
+2.  Type the following command in chat: `/data get entity @s`
+    
+3.  Press Enter. This will dump all of your player's data into the chat. Because there is so much data, it is highly recommended to open your `.minecraft/logs/latest.log` file in a text editor to read it easily.
+    
+4.  Search through the data for the name of the mod you want to link. Most modded player stats are saved near the bottom inside a section called `ForgeCaps` but not always (make sure to check).
+    
+5.  Once you find the stat (e.g., `"thirstLevel": 15`), look at the "folders" it is inside to build your NBT Path.
+    
+
+#### Nested NBT Paths
+
+Use `.` to navigate inside nested NBT tags, chaining as many levels as needed to reach the value you found using the command above:
+
+```
+# ForgeCaps tag → legendarysurvivaloverhaul:thirst tag → hydrationLevel value 
+"ForgeCaps.legendarysurvivaloverhaul:thirst.hydrationLevel" 
+
+# ForgeCaps tag → legendarysurvivaloverhaul:temperature tag → temperature value 
+"ForgeCaps.legendarysurvivaloverhaul:temperature.temperature" 
+
+# ForgeCaps tag → somemod:player_stats tag → skills tag → mining_level value 
+"ForgeCaps.somemod:player_stats.skills.mining_level"
+
+```
+
+> **Troubleshooting:** If the correct path still doesn't work, try prefixing with `ForgeCaps.` followed by the rest of the path. Example: `"NBT;ForgeCaps.legendarysurvivaloverhaul:temperature.temperature;*<;12;40;2.0;65535;❄"` and vice versa.
+
+----------
+
 ### Universal Penalties (NBT & Status Effects)
 
 Link any mod's data: thirst, temperature, radiation, magic: to the stamina system using comparators. Supports gradual buildup or instant application.
@@ -70,8 +107,6 @@ The 8th argument (IconText) sets what appears on the bar. Type any character or 
 "EFFECT;hordes:infected;!*;0;80;10.0;8388736;🦠"
 ```
 
-#### Nested NBT Paths (you should read this incase it doesn't work, it is located at the bottom of universal buff)
-
 ----------
 
 ### Universal Buffs (NBT & Status Effects)
@@ -117,43 +152,6 @@ Append `_MULTIPLIER` to any mode (e.g., `PASSIVE_OVER_MULTIPLIER`) to scale the 
 # Strength II (Amp 1): 1.50x -> 3.0/sec, cap 30.0
 "EFFECT;minecraft:strength;PASSIVE_OVER_MULTIPLIER;-1;20.0;2.0;1.25"
 ```
-
-----------
-
-#### How to Find Player NBT Data In-Game
-
-To link Peak Stamina to another mod, you need to know exactly what the other mod calls its data. You can find this out easily in-game using vanilla commands:
-
-1.  Join your world with the target mod installed.
-    
-2.  Type the following command in chat: `/data get entity @s`
-    
-3.  Press Enter. This will dump all of your player's data into the chat. Because there is so much data, it is highly recommended to open your `.minecraft/logs/latest.log` file in a text editor to read it easily.
-    
-4.  Search through the data for the name of the mod you want to link. Most modded player stats are saved near the bottom inside a section called `ForgeCaps` but not always (make sure to check).
-    
-5.  Once you find the stat (e.g., `"thirstLevel": 15`), look at the "folders" it is inside to build your NBT Path.
-    
-
-#### Nested NBT Paths
-
-Use `.` to navigate inside nested NBT tags, chaining as many levels as needed to reach the value you found using the command above:
-
-```
-# ForgeCaps tag → legendarysurvivaloverhaul:thirst tag → hydrationLevel value 
-"ForgeCaps.legendarysurvivaloverhaul:thirst.hydrationLevel" 
-
-# ForgeCaps tag → legendarysurvivaloverhaul:temperature tag → temperature value 
-"ForgeCaps.legendarysurvivaloverhaul:temperature.temperature" 
-
-# ForgeCaps tag → somemod:player_stats tag → skills tag → mining_level value 
-"ForgeCaps.somemod:player_stats.skills.mining_level"
-
-```
-
-> **Troubleshooting:** If the correct path still doesn't work, try prefixing with `ForgeCaps.` followed by the rest of the path. Example: `"NBT;ForgeCaps.legendarysurvivaloverhaul:temperature.temperature;*<;12;40;2.0;65535;❄"`
-
-----------
 
 ## ParCool Compatibility
 
