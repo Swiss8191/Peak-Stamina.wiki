@@ -1,7 +1,7 @@
 # Experimental Features
 
 The features on this page are considered experimental. They may impact game balance or performance depending on your server size and mod list. These settings are located in `config/peak_stamina/lists.toml`.
-> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds.
+> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file). [Version 1.8.15+ only]
 
 ## Entity Stamina
 
