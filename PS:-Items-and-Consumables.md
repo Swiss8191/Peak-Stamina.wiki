@@ -2,7 +2,7 @@
 # Items and Consumables
 
 This page explains how to assign stamina costs to specific items and how to create complex effects for food and potions. These settings are located in `config/peak_stamina/lists.toml` once again, there are a few configs in `config/peak_stamina/common.toml`.
-> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file).
+> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file). [Version 1.8.15+ only]
 
 ## Item Depletion Costs
 
