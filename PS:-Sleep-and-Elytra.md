@@ -1,7 +1,7 @@
 # Sleep and Elytra
 
 This page covers fatigue recovery mechanics and the elytra stall system. These settings are located in `config/peak_stamina/common.toml`.
-> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds.
+> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file) with the exception of a few configs that require you to leave the world and rejoin the world.
 ## Sleep and Fatigue Recovery
 
 Fatigue accumulates when staying at low stamina, but it can be managed through rest and specialized food.
