@@ -4,6 +4,7 @@
 This page details how the Weight System calculates inventory burden and applies stamina penalties. These settings are primarily located in `config/peak_stamina/lists.toml` there are a few configs in `config/peak_stamina/common.toml` aswell.
 
 The weight system tracks the total burden of items in a player's inventory and applies a stamina penalty when they exceed their capacity. This penalty scales linearly between the threshold and the limit.
+> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds.
 
 ## Core Settings
 
