@@ -16,7 +16,6 @@
 
 ### [Light Dust](Light-Dust-Home)
 * [[LD: Dust Types]]
-* [[LD: Crafting Recipes]]
 * [[LD: Light Levels]]
 
 ***
