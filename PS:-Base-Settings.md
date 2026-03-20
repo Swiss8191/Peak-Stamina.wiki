@@ -57,6 +57,6 @@ These values define the "floor" and "ceiling" of the stamina system and how fati
 ### Navigation
 
 * [[Peak Stamina Home]]
-* [[PS: Sleep and Elytra]] (Next Section)
+* [[PS: Combat, Sleep, and Elytra]] (Next Section)
 
 ---
