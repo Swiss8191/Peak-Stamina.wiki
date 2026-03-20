@@ -1,6 +1,6 @@
 # Combat, Sleep, and Elytra
 
-This page covers fatigue recovery mechanics and the elytra stall system. These settings are located in `config/peak_stamina/common.toml`.
+This page covers the combat & dynamic weapon weight mechanics, fatigue recovery mechanics, and the elytra stall system. These settings are located in `config/peak_stamina/common.toml`.
 > You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file). [Version 1.8.15+ only]
 
 ----------
