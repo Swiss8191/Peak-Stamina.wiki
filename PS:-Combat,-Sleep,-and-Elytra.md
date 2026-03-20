@@ -47,7 +47,7 @@ These settings apply when your swing successfully connects with a target.
     
 -   `attackWeightScaleFactor` (Default: `1.0`): How intensely weight affects the attack cost.
     
--   `attackWeightMinMultiplier` (Default: `0.1`): The absolute minimum stamina cost multiplier.
+-   `attackWeightMinMultiplier` (Default: `0.4`): The absolute minimum stamina cost multiplier.
     
 -   `attackWeightMaxMultiplier` (Default: `5.0`): The absolute maximum stamina cost multiplier.
     
@@ -64,7 +64,7 @@ You can configure missed attacks to drain different amounts of stamina, and scal
     
 -   `missedAttackWeightScaleFactor` (Default: `1.0`): How intensely weight affects the missed attack cost.
     
--   `missedAttackWeightMinMultiplier` (Default: `0.1`): The minimum possible stamina cost multiplier for missed attacks.
+-   `missedAttackWeightMinMultiplier` (Default: `0.4`): The minimum possible stamina cost multiplier for missed attacks.
     
 -   `missedAttackWeightMaxMultiplier` (Default: `5.0`): The maximum possible stamina cost multiplier for missed attacks.
     
