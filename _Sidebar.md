@@ -4,7 +4,7 @@
 
 ### [Peak Stamina](Peak-Stamina-Home)
 * [[PS: Base Settings]]
-* [[PS: Sleep and Elytra]]
+* [[PS: Combat, Sleep, and Elytra]]
 * [[PS: Weight System]]
 * [[PS: Items and Consumables]]
 * [[PS: Universal Integrations]]
