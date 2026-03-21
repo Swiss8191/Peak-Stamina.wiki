@@ -6,12 +6,12 @@ Light Dust is a lightweight client side mod that adds floating dust to your worl
 
 ### Quick Navigation
 
-  * [LD: Spawning & Performance] — Density caps, distance falloff (LODs), daylight rules, and occlusion culling.
-  * [LD: Color & Tinting] — Ambient biome colors, block light tints, and underground cave triggers.
-  * [LD: Visuals & Environment] — Particle size, opacity for shaders, and weather wind intensity.
-  * [LD: Interactions & Action Dust] — Block-breaking bursts, ricochets, heavy landing shockwaves, and player push radius.
-  * [LD: Handheld Lights & Thermal Updrafts] — Dynamic lighting for items (with Curios/Accessories support) and heat sources.
-  * [LD: Experimental Features] — Entity disturbance (mobs pushing dust) and fluid dust settling.
+  * [[LD: Spawning & Performance]] — Density caps, distance falloff (LODs), daylight rules, and occlusion culling.
+  * [[LD: Color & Tinting]] — Ambient biome colors, block light tints, and underground cave triggers.
+  * [[LD: Visuals & Environment]] — Particle size, opacity for shaders, and weather wind intensity.
+  * [[LD: Interactions & Action Dust]] — Block-breaking bursts, ricochets, heavy landing shockwaves, and player push radius.
+  * [[LD: Handheld Lights & Thermal Updrafts]] — Dynamic lighting for items (with Curios/Accessories support) and heat sources.
+  * [[LD: Experimental Features]] — Entity disturbance (mobs pushing dust) and fluid dust settling.
 
 -----
 
