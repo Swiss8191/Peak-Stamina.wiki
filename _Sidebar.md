@@ -14,13 +14,7 @@
 
 ***
 
-### [Light Dust](Light-Dust-Home)
-* [[LD: Dust Types]]
-* [[LD: Light Levels]]
-
-***
-
 ### Community & Support
-* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/peak-stamina)
-* [Modrinth](https://modrinth.com/mod/peak-stamina)
+* [CurseForge](https://www.curseforge.com/members/swiss819/projects)
+* [Modrinth](https://modrinth.com/user/swisscheese819)
 * [Report an Issue](https://github.com/Swiss8191/Peak-Stamina/issues)
