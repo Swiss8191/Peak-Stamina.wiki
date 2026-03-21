@@ -25,8 +25,8 @@ If you have any questions on how to do a specific thing or just a suggestion, fe
 
 ### Global Links
 
-  * [[Main Wiki Hub]https://github.com/Swiss8191/Peak-Stamina/wiki
+  * [[Main Wiki Hub](https://github.com/Swiss8191/Peak-Stamina/wiki)
 
-  * [[Report a Bug]https://github.com/Swiss8191/Light-Dust/issues
+  * [[Report a Bug](https://github.com/Swiss8191/Light-Dust/issues)
 
 -----
