@@ -41,7 +41,7 @@ These settings apply when your swing successfully connects with a target.
 
 -   `depletionAttack` (Default: `3.45`): Base stamina drained per successful attack.
     
--   `attackCostScalesWithWeight` (Default: `false`): Enables or disables the dynamic weight formula for successful hits.
+-   `attackCostScalesWithWeight` (Default: `true`): Enables or disables the dynamic weight formula for successful hits.
     
 -   `attackWeightNormalizer` (Default: `3.0`): The baseline weapon weight that results in exactly a 1.0x stamina cost multiplier.
     
@@ -58,7 +58,7 @@ You can configure missed attacks to drain different amounts of stamina, and scal
 
 -   `depletionMissedAttack` (Default: `1.0`): Base stamina drained when swinging at the air.
     
--   `missedAttackCostScalesWithWeight` (Default: `false`): Enables or disables the dynamic weight formula for missed attacks.
+-   `missedAttackCostScalesWithWeight` (Default: `true`): Enables or disables the dynamic weight formula for missed attacks.
     
 -   `missedAttackWeightNormalizer` (Default: `3.0`): The baseline weapon weight for a 1.0x multiplier on missed attacks.
     
