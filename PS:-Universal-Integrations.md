@@ -62,12 +62,18 @@ Link any mod's data: thirst, temperature, radiation, magic: to the stamina syste
 
 > `EFFECT` checks the amplifier, not the displayed level. Amplifier `0` = Level I.
 
-#### Comparator Modes
+#### Scale Modes
 
 | Operator | Behavior |
 | :--- | :--- |
 | `>` | Linear penalty as value rises above Threshold, maxing at WorstValue. |
 | `<` | Linear penalty as value falls below Threshold, maxing at WorstValue. |
+
+
+#### Multiplier Modes
+
+| Operator | Behavior |
+| :--- | :--- |
 | `*` | Each point above Threshold adds MaxPenalty, capped at WorstValue. Formula: `(Current - Threshold) * MaxPenalty` |
 | `*<` | Each point below Threshold adds MaxPenalty, capped at WorstValue. Formula: `(Threshold - Current) * MaxPenalty` |
 
