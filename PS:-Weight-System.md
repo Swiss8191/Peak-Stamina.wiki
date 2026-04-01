@@ -66,10 +66,10 @@ Once you define a path here, the weight system will extract the hidden Virtual I
 
 Format: `"base_item_id ; nbt.path.to.id ; fallbackWeight ; applyFallbackIfMissing"`
 
-* **fallbackWeight**: The weight to apply if the extracted ID is NOT found in your Explicit Item Weights list.
-* **applyFallbackIfMissing**: `true` or `false`. Determines if the fallback weight should be applied if the NBT folders are completely empty.
-    * Use `true` for the core item itself (e.g., Ammo). If the tag is missing, the physical bullet still exists and needs weight.
-    * Use `false` for optional add-ons (e.g., Scopes). If the tag is missing, it means no scope is equipped, so you shouldn't add phantom weight for it.
+>**fallbackWeight**: The weight to apply if the extracted ID is NOT found in your Explicit Item Weights list.<br>
+>**applyFallbackIfMissing**: `true` or `false`. Determines if the fallback weight should be applied if the NBT folders are completely empty.
+>   * Use `true` for the core item itself (e.g., Ammo). If the tag is missing, the physical bullet still exists and needs weight.
+>   * Use `false` for optional add-ons (e.g., Scopes). If the tag is missing, it means no scope is equipped, so you shouldn't add phantom weight for it.
 
 ```toml
 nbtWeightPaths = [
