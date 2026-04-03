@@ -60,9 +60,9 @@ customTagWeights = [
 
 Most items in Minecraft use a standard Item ID (e.g., `minecraft:apple`). For those, you do NOT need this list; just put them directly into the Explicit Item Weights list. 
 
-However, some complex mods (like TACZ) use a single base item (e.g., `tacz:ammo`) and store the ACTUAL specific item ID (like `tacz:9mm`) hidden inside NBT folders. This list tells the weight system exactly where to look inside the NBT data to find that true "Virtual ID".
+However, some complex mods (like TACZ) use a single base item (e.g., `tacz:ammo`) and store the actual specific item ID (like `tacz:9mm`) hidden inside NBT folders. This list tells the weight system exactly where to look inside the NBT data to find that true ID.
 
-Once you define a path here, the weight system will extract the hidden Virtual ID. You must then put THAT extracted ID into your **Explicit Item Weights** list to assign it a specific weight!
+Once you define a path here, the weight system will extract the hidden ID. You must then put that extracted ID into your `Explicit Item Weights` list to assign it a specific weight!
 
 Format: `"base_item_id ; nbt.path.to.id ; fallbackWeight ; applyFallbackIfMissing"`
 
