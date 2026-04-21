@@ -88,7 +88,7 @@ customTooltips = [
 
 The stamina bar uses dynamic colors and icons to represent different states and external mod integrations.
 
-### Penalty Overlays
+#### Penalty Overlays
 When a penalty is active, a portion of your maximum stamina bar is "blocked" by a specific color:
 * **Fatigue:** Dark Grey
 * **Hunger:** Orange/Brown
@@ -96,12 +96,12 @@ When a penalty is active, a portion of your maximum stamina bar is "blocked" by 
 * **Weight:** Dark Blue
 * **Universal Penalties:** Custom colors defined in `lists.toml`.
 
-### Bonus Stamina
+#### Bonus Stamina
 When Bonus Stamina (overflow) is active, the bar stacks on top of itself.
 * **Overflow Shading:** Each new tier of bonus stamina is shaded slightly darker than the previous one.
 * **Multipliers:** A label (e.g., `2x`, `3x`) appears on the left side of the bar to indicate how many "layers" of stamina you currently have.
 
-### Penalty Icons
+#### Penalty Icons
 If `showIcons` is enabled, small symbols or text (defined in your Universal Penalties config) will appear on the bar to indicate exactly what is draining your capacity (e.g., 💧 for thirst or 🔥 for heat).
 
 ***
