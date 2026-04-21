@@ -4,7 +4,7 @@
 This page explains how to customize the appearance, animations, and behavior of the stamina bar. These settings are located in `config/peak_stamina/client.toml`.
 > You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file). [Version 1.8.15+ only]
 
-## Auto HUD System
+### Auto HUD System
 
 The Auto HUD system allows the stamina bar to hide itself when not needed.
 
@@ -19,7 +19,7 @@ The Auto HUD system allows the stamina bar to hide itself when not needed.
 
 ---
 
-## Animation and Easing
+### Animation and Easing
 
 You can customize the "feel" of the HUD animations using different easing curves.
 
@@ -33,6 +33,58 @@ You can customize the "feel" of the HUD animations using different easing curves
 * `autoHudSlideDistance` (Default: `40`): The number of pixels the bar moves when sliding.
 
 ---
+
+### Custom Tooltips 
+
+This system allows you to define which stamina related statistics appear on item tooltips in game.
+-   `enableTooltips` _(Default: `true`)_: Master switch to enable or disable stamina information on item tooltips.
+-   `advancedTooltipsOnly` _(Default: `false`)_: If true, stamina tooltips will only appear when F3+H (Advanced Tooltips) is active in game.
+
+**Format:** `"CONTENT_TYPE;PLACEMENT;LABEL_COLOR;VALUE_COLOR"`
+
+| Parameter | Description |
+| :--- | :--- |
+| CONTENT_TYPE | The specific stamina stat or effect to display (e.g., `WEIGHT`, `INSTANT_STAMINA`). |
+| PLACEMENT | Where the tooltip appears: `BOTTOM` (end of tooltip) or `BELOW_NAME` (immediately under the item name). |
+| LABEL_COLOR | The color of the stat name (e.g., "Weight:"). See color list below. |
+| VALUE_COLOR | The color of the numerical value or effect (e.g., "15.0"). See color list below. |
+
+#### Available Content Types
+
+-   `WEIGHT`: Displays the item's weight.
+-   `ATTACK_COST`: Shows stamina drain per successful swing.
+-   `MISSED_ATTACK_COST`: Shows stamina drain when swinging at air.
+-   `USE_COST`: Shows instant cost on right-click.
+-   `TICK_COST`: Shows continuous drain while holding/using.
+-   `BLOCK_COST`: Shows stamina drain when blocking with a shield.
+-   `INSTANT_STAMINA`: Displays how much stamina is restored upon consumption.
+-   `BONUS_STAMINA`: Displays the amount of gold "Bonus Stamina" granted.
+-   `REGEN_MODIFIER`: Shows the percentage boost or penalty to recovery speed.
+-   `CURES`: Lists which penalties (Fatigue, Poison, etc.) the item removes.
+> You can configure what will show in the tooltips for each of them as well.
+
+#### Color Palette
+
+You can use the following standard Minecraft color names for both labels and values:
+
+`BLACK`, `DARK_BLUE`, `DARK_GREEN`, `DARK_AQUA`, `DARK_RED`, `DARK_PURPLE`, `GOLD`, `GRAY`, `DARK_GRAY`, `BLUE`, `GREEN`, `AQUA`, `RED`, `LIGHT_PURPLE`, `YELLOW`, `WHITE`.
+
+#### Examples
+The order in which you list these entries determines the order they appear in your tooltips. 
+
+```
+customTooltips = [
+    "WEIGHT;BOTTOM;DARK_GRAY;WHITE",
+    "ATTACK_COST;BOTTOM;DARK_GRAY;WHITE",
+    "INSTANT_STAMINA;BOTTOM;DARK_GRAY;GREEN",
+    "BONUS_STAMINA;BOTTOM;DARK_GRAY;GOLD",
+    "CURES;BOTTOM;DARK_GRAY;WHITE"
+]
+```
+
+> **Note:** Tooltips will only appear on items that actually possess the corresponding stat or effect. For example, a `WEIGHT` tooltip won't show on an item with 0 weight unless explicitly configured.
+
+----------
 
 ## Visual Indicators
 
