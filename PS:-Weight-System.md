@@ -29,7 +29,7 @@ Using the default `autoWeightBase` of `10.0`, a single sword (stack of 1), a sta
 
 ## Customizing Weights
 
-### Explicit Item Weights
+#### Explicit Item Weights
 
 Format: `"modid:item;weight"`
 Note: Weight is applied per individual item, not per stack. This list also accepts **"Virtual IDs"** extracted by the Advanced NBT system (see below).
@@ -43,7 +43,7 @@ customItemWeights = [
 ]
 ```
 
-### Tag Weights
+#### Tag Weights
 
 Format: `"tag;weight"`
 Note: This applies the specified weight to every individual item within that tag.
@@ -56,7 +56,7 @@ customTagWeights = [
 ]
 ```
 
-### Advanced NBT Weight Extraction (For Complex Mods)
+## Advanced NBT Weight Extraction (For Complex Mods)
 
 Most items in Minecraft use a standard Item ID (e.g., `minecraft:apple`). For those, you do NOT need this list; just put them directly into the Explicit Item Weights list. 
 
@@ -92,7 +92,7 @@ nbtWeightPaths = [
 
 ## Mod Compatability
 
-### Container Support
+#### Container Support
 
 Containers like Shulker Boxes, Curios, and PackedUp are supported automatically. The system scans the contents to include their weight in the total.
 
@@ -100,7 +100,7 @@ Containers like Shulker Boxes, Curios, and PackedUp are supported automatically.
 * `customContainerPaths`: Used for modded backpacks that store data in unique NBT paths.
 * Format: `"modid:item;path.to.list"`
 
-### Carry Capacity
+#### Carry Capacity
 
 A player's carry capacity can be increased using the following attribute:
 
