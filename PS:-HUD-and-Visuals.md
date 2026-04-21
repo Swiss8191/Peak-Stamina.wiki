@@ -4,7 +4,7 @@
 This page explains how to customize the appearance, animations, and behavior of the stamina bar. These settings are located in `config/peak_stamina/client.toml`.
 > You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes (saving the file). [Version 1.8.15+ only]
 
-### Auto HUD System
+## Auto HUD System
 
 The Auto HUD system allows the stamina bar to hide itself when not needed.
 
@@ -17,9 +17,7 @@ The Auto HUD system allows the stamina bar to hide itself when not needed.
 * `autoHudThreshold` (Default: `1.0`): Automatically shows the bar if stamina drops below this percentage (1.0 = 100%).
 * `autoHudShowOnPenalties` (Default: `true`): Forces the bar to remain visible as long as any active penalty (Weight, Fatigue, Poison, etc.) is present.
 
----
-
-### Animation and Easing
+#### Animation and Easing
 
 You can customize the "feel" of the HUD animations using different easing curves.
 
@@ -34,7 +32,7 @@ You can customize the "feel" of the HUD animations using different easing curves
 
 ---
 
-### Custom Tooltips 
+## Custom Tooltips 
 
 This system allows you to define which stamina related statistics appear on item tooltips in game.
 -   `enableTooltips` _(Default: `true`)_: Master switch to enable or disable stamina information on item tooltips.
