@@ -40,7 +40,7 @@ Use `.` to navigate inside nested NBT tags, chaining as many levels as needed to
 
 ----------
 
-### Universal Penalties (NBT & Status Effects)
+## Universal Penalties (NBT & Status Effects)
 
 Link any mod's data: thirst, temperature, radiation, magic: to the stamina system using comparators. Supports gradual buildup or instant application.
 
@@ -115,7 +115,7 @@ The 8th argument (IconText) sets what appears on the bar. Type any character or 
 
 ----------
 
-### Universal Buffs (NBT & Status Effects)
+## Universal Buffs (NBT & Status Effects)
 
 Works identically to Universal Penalties, but grants Bonus Stamina instead of penalizing the player.
 
@@ -177,7 +177,17 @@ Peak Stamina includes support for the **ParCool** mod. As long as you have at le
 
 > **Note:** Use a negative cost value to cause a parkour action to restore stamina instead.
 
+---
+
+## Combat Roll Compatability
+
+You can only use a roll when you have sufficient stamina to initiate one. Otherwise you can't.
+
+- `combatRollCost`: How much each roll costs.
+
 ----------
+
+### Navigation
 
 * [[PS: Items and Consumables]] (Previous)
 
