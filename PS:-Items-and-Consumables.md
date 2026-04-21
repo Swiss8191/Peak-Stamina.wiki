@@ -8,7 +8,7 @@ This page explains how to assign stamina costs to specific items and how to crea
 
 Assign stamina costs to any item. Multiple cost types can be stacked on a single item (e.g., a shield that drains stamina to hold and to block). Using a negative value will restore stamina during the action.
 
-### Cost Types
+#### Cost Types
 
 * `TICK`: Drains stamina continuously while the item is in use. Cancels the action if stamina hits 0.
 * `BLOCK`: Drains stamina when a shield blocks damage. Format: `BLOCK;BaseCost;DamageMultiplier`.
@@ -35,7 +35,7 @@ Assign stamina costs to any item. Multiple cost types can be stacked on a single
 
 You can chain multiple effects onto a single item to create complex interactions.
 
-### Effect Types
+#### Effect Types
 
 * `INSTANT;Amount`: Instantly restores stamina.
 * `BONUS;Amount`: Grants Bonus Stamina (gold bar) that decays over time.
