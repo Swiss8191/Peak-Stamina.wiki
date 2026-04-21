@@ -9,7 +9,7 @@ This page covers the combat & dynamic weapon weight mechanics, fatigue recovery 
 
 Peak Stamina separates combat into two distinct actions: Successful Attacks (hitting an entity) and Missed Attacks (swinging at the air). You can toggle on or off the Dynamic Weight Scaling system.
 
-### The Weight Scaling Formula
+#### The Weight Scaling Formula
 
 When weight scaling is enabled, the stamina drained by an attack is multiplied by a calculated weight factor based on the weapon you are holding.
 
@@ -35,7 +35,7 @@ The formula used by the mod is:
 > -   **Holding a Dagger (Weight 1.5):** Multiplier is 0.5x. Cost = 1.72 stamina.
 >     
 
-### Hit Attack Settings
+#### Hit Attack Settings
 
 These settings apply when your swing successfully connects with a target.
 
@@ -52,7 +52,7 @@ These settings apply when your swing successfully connects with a target.
 -   `attackWeightMaxMultiplier` (Default: `5.0`): The absolute maximum stamina cost multiplier.
     
 
-### Missed Attack Settings
+#### Missed Attack Settings
 
 You can configure missed attacks to drain different amounts of stamina, and scale differently with weight, compared to successful hits.
 
