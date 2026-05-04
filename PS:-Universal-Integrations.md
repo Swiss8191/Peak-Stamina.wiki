@@ -33,10 +33,16 @@ Use `.` to navigate inside nested NBT tags, chaining as many levels as needed to
 
 # ForgeCaps tag → somemod:player_stats tag → skills tag → mining_level value 
 "ForgeCaps.somemod:player_stats.skills.mining_level"
-
 ```
 
-> **Troubleshooting:** If the correct path still doesn't work, try prefixing with `ForgeCaps.` followed by the rest of the path. Example: `"NBT;ForgeCaps.legendarysurvivaloverhaul:temperature.temperature;*<;12;40;2.0;65535;❄"` and vice versa.
+> **Troubleshooting Forge:** If the correct path still doesn't work, try prefixing with `ForgeCaps.` followed by the rest of the path. Example: `"NBT;ForgeCaps.legendarysurvivaloverhaul:temperature.temperature;*<;12;40;2.0;65535;❄"` and vice versa.
+
+> **Troubleshooting NeoForge:** If you are on NeoForge 1.21.1 and a simple path doesn't work, ensure you are prefixing it with neoforge:attachments (not forgecaps). followed by the rest of the path.
+
+```
+# neoforge:attachments tag → legendarysurvivaloverhaul:thirst tag → hydrationLevel value 
+"neoforge:attachments.legendarysurvivaloverhaul:thirst.hydrationLevel" 
+```
 
 ----------
 
