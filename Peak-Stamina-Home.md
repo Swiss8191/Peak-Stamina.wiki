@@ -4,6 +4,8 @@
 
 Peak Stamina replaces vanilla sprinting with a resource management system involving fatigue, hunger, and weight. Use the navigation links below to find specific configuration guides and technical details.
 
+## As of the release of v2.0.0, I will no longer be updating this wiki as the wiki is inside the config menu added in the update.
+
 ### Quick Navigation
 
 * [[PS: Base Settings]] — Master switches, action costs, and recovery rates.
